@@ -6,6 +6,7 @@
 ![Último commit](https://img.shields.io/github/last-commit/JcUruguay/legion-del-mal)
 ![Licencia](https://img.shields.io/github/license/JcUruguay/legion-del-mal)
 
+# Juan Andres Cardona
 
 # 🦹‍♂️ La Legión del Mal
 
